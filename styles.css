@@ -1,0 +1,202 @@
+/* 1. CONFIGURACIÓN GENERAL */
+* {
+    box-sizing:border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* 2. CUERPO DE LA PÁGINA */
+body {
+    background-image: url(img_fondo.jpg);
+    background-size: cover;
+    background-position: center-top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* 3. CONTENIDO PRINCIPAL */
+.invitacion {
+    width: 90%;
+    max-width: 480px;
+    margin: 24px auto;
+    padding: 40px 30px;
+}
+
+/* 4. TÍTULO Y MÚSICA */
+.encabezado {
+    text-align: center;
+    font-family:'Cormorant Garamond', serif;
+    font-size: 40px;
+    color: #aa6274 ;
+}
+
+.encabezado p {
+    margin-top: 25px;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    color: black;
+}
+
+#btnMusica {
+    margin-top: 20px;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    background-color: #e3a4b4c9;
+    color: rgba(0, 0, 0, 0.751);
+    border-radius: 20px;
+    padding:20px;
+     border: none;
+    margin-bottom: 20px;
+}
+
+/* 5. FECHA */
+.fecha {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.fecha p {
+    font-size: 18px;
+    margin: 0;
+}
+
+.fecha strong {
+    font-size: 35px;
+    color: #b87989;
+}
+
+
+/* 6. PRESENTACIÓN DE LA NIÑA */
+.presentacion {
+    text-align: center;
+    margin: 35px 15px;
+    padding: 20px;
+}
+
+.presentacion p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.nombre_bau {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #000000;
+    margin-top: 20px;
+}
+
+/* 7. PADRES Y PADRINOS */
+.familia {
+    text-align: center;
+    margin: 35px, 15px;
+    padding: 20px;
+}
+
+.familia h3,
+.padrinos h3 {
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.familia p,
+.padrinos p {
+    text-align: center;
+}
+
+
+/* 8. LUGAR DE LA CEREMONIA */
+.lugar {
+    text-align: center;
+    padding: 20px;
+    margin: 25px 15px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+}
+
+.lugar h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color:#aa6274 ;
+    margin-bottom: 10px;
+}
+
+.lugar a {
+    color: #040001;
+    font-weight: bold;
+}
+
+
+/* 9. RECEPCIÓN */
+.recepcion {
+    text-align: center;
+    padding: 20px;
+    margin: 25px 15px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+}
+
+.recepcion h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color: #aa6274 ;
+    margin-bottom: 10px;
+}
+
+.recepcion a {
+    color:#040001;
+    font-weight: bold;
+}
+
+
+/* 10. LLUVIA DE SOBRES */
+.lluvia-sobres {
+    text-align: center;
+    padding: 25px;
+    margin: 30px 15px;
+}
+
+.lluvia-sobres h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.lluvia-sobres p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* 11. BOTONES Y ENLACES */
+/* Efectos de botones */
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Efectos de enlaces */
+a {
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #d8c236;
+    text-decoration: underline;
+    transform: scale(1.05);
+}
+
